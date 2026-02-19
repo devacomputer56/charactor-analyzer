@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3分性格診断</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>3分性格診断</h1>
+        </header>
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen">
+            <p>20個の質問に答えて、あなたの性格タイプを診断しましょう。<br>約3分で完了します。</p>
+            <button id="start-btn" class="primary-btn">診断を始める</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen hidden">
+            <div class="progress-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <div class="question-container">
+                <p id="question-number">質問 1 / 20</p>
+                <h2 id="question-text">ここに質問が表示されます</h2>
+                <div class="options-container">
+                    <button class="option-btn" data-score="3">非常に当てはまる</button>
+                    <button class="option-btn" data-score="1">やや当てはまる</button>
+                    <button class="option-btn" data-score="-1">あまり当てはまらない</button>
+                    <button class="option-btn" data-score="-3">全く当てはまらない</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen hidden">
+            <h2>あなたの診断結果</h2>
+            <div id="result-type-container">
+                <h3 id="result-type">性格タイプ名</h3>
+                <p id="result-code">XXXX</p>
+            </div>
+            <p id="result-description">ここに詳細な説明が表示されます。</p>
+            <button id="restart-btn" class="secondary-btn">もう一度診断する</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
